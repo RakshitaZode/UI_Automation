@@ -1,0 +1,53 @@
+❌ Failed to take or attach screenshot: page.screenshot: Test timeout of 30000ms exceeded.
+Call log:
+  - taking page screenshot
+  - waiting for fonts to load...
+  - fonts loaded
+
+    at screenshotOnFailure (C:\Playwright\utils\screenshotOnFailure.ts:7:43)
+    at C:\Playwright\tests\home.spec.ts:23:11 {
+  [Symbol(step)]: {
+    location: {
+      file: 'C:\\Playwright\\utils\\screenshotOnFailure.ts',
+      line: 7,
+      column: 43,
+      function: 'screenshotOnFailure'
+    },
+    category: 'pw:api',
+    title: 'Screenshot',
+    apiName: 'page.screenshot',
+    params: { fullPage: true, mask: undefined, timeout: 0, type: undefined },
+    group: undefined,
+    stepId: 'pw:api@43',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@43',
+      _title: 'Screenshot',
+      _parentStep: [TestStepInfoImpl],
+      skip: [Function (anonymous)]
+    },
+    recoverFromStepError: [AsyncFunction: recoverFromStepError],
+    complete: [Function: complete],
+    endWallTime: 1759672426498,
+    error: {
+      message: 'Error: page.screenshot: Test timeout of 30000ms exceeded.\n' +
+        'Call log:\n' +
+        '\x1B[2m  - taking page screenshot\x1B[22m\n' +
+        '\x1B[2m  - waiting for fonts to load...\x1B[22m\n' +
+        '\x1B[2m  - fonts loaded\x1B[22m\n',
+      stack: 'Error: page.screenshot: Test timeout of 30000ms exceeded.\n' +
+        'Call log:\n' +
+        '\x1B[2m  - taking page screenshot\x1B[22m\n' +
+        '\x1B[2m  - waiting for fonts to load...\x1B[22m\n' +
+        '\x1B[2m  - fonts loaded\x1B[22m\n' +
+        '\n' +
+        '    at screenshotOnFailure (C:\\Playwright\\utils\\screenshotOnFailure.ts:7:43)\n' +
+        '    at C:\\Playwright\\tests\\home.spec.ts:23:11',
+      cause: undefined
+    }
+  }
+}

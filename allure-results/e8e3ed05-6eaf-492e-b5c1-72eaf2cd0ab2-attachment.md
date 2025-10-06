@@ -1,0 +1,161 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+    - iframe [ref=e9]:
+      - generic [ref=f1e2]:
+        - link "Advertisement" [ref=f1e4] [cursor=pointer]:
+          - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsuY87J0fP5xt4LPiu4neXvbmLuPTvyAJak-rsVzHRzVjranoe2eq7yVq0pTxO6_M1l70YSveFk0nEaMEC7I_mIrDmnwE_ESQVWsp6Pj6t66sxxJmKK-NA3p0m_pRCNHfMOx4ViUm-dIww1OLp0eDrHn4YN2I7JWOH6zItoCN5wCngWHwDOHMWKHzZlwBW9dSoYEVGdWiZGgJiFRW5NkmeAjyNo6Y5DqwMUjwEFs7RLk3l7JqPPfXEt7iqYqiDKQZjIw6uw7mCN5K4gKli3ei7EiUA-FcENcZl_CPlcp5zb34Hxmalo4Z0ImSUoYaztFIrdJJyhFl2Jzebl55sW2EsopiZlkhFWer-YIA2htNTeIlIFcYdpynvhzHfpBkhMr-_vt-GWgddfDPDqlMQXbwVfsP5l2fkQ19wZNUeAkfbs1WylageqrYGusVJri7D9-hxMgCh4utsMzm7YIBrUElZyI2L7ja7w4uY1DytWkPFixynx1iUEaZmGrMRZszFrG37nOm-dsQwAlgmQehnsUEixn18Ahg9RQlv3zNpv3PRDFAfz7_wCNnP4tc1PiAsn0pfOS25FoX0_uvgc2s4cye7tV4SaovJHtwOUeHx7DfHLLLaSjMvtWsST347wq_kEmVFWNeqQE4XuBrEzf2jLzaLmrjnt0QETz-kxDK1z_ah4mbjFwLrb-dm8R6N0iKcBpk1KhX9hbQIfAguLetyKPTTXMTNr2w9Y5iiB2Zb2s6ikxs_WdZ90bHImQ1Q70JgevFlN8HI6AaQJ6Cv9HW1PwaP2Vt7bymLhRzWsj7yNh1KfIBsTGqwPpwTE8aHb_SPm17eQP4FmIN89eMyUJxk0WRDyVGGlt7nz7_EcJ4re5i3TvqPdcL1ygL1aRkDYscsBOn7HD_I9ANKlgowUUt9WdCU9NyOdkQjc0ERAKh6l-GP4Z6Mz_e8HwUvFAa_FUwFAFefbbYcltJm20WfLZs834Yc7kFADgqoHPIz4xwow3Zx9zKIMNPdGnGsSFZ5EPRRz2vNM3Pci5tZCacbZXwNP4nHekrHvsgIh254OfjunBASxTWVCVN6PR7KwUhPlch8ePWXQIa4qv3TW37D92-abpezTGiD6mX51PEXuwm6no0fk-uhx8Iie9jSa89iI2eA6pmbakXRamgZaW52MPLCu6eOJ-jekEIc9YpKhImD3vl_eZFX1Ov3qExqshvTMhr5UAYrNU9-Bsfk_kuZKhtzlUgOC5PCr6vI8afRxI6HWcX_McD9HyhCPywYgwyeiEsKTfWxALLid5SrVusfgUW-C-sPiv9dIw-cKsPqEg1zXrtUyid0p907u-o1QJjNmSg5Ity7JUAwefhAX8yMoq8nR27dfAXmgpWPe_G0nfWjSCUsBNIM-bWJLUczlWh_GKJxb4PxFJJlilArUqJ1hjwE6s_m76id892Cfr1jVE0mQzSkSe_MR7my7XRUHK1y_nmpg-wZEoIHQNrS8q1nHDuFU6v28IJ42s4X7zvy-FcIka83Gb_Av_ji0TcJxl6s1brq9tf9td4MQFkdpbkIHKz3nryvg&sai=AMfl-YQ3GdPGRXDntzFZwUq-RbwmBdhPWQ0IyQ8zdhM1g1_UjLfWbiU1zTkxpsbjnvK7w89L7VuPGN4S85LM_XzSdJF5lLLLJmMfXu06eguUP5zIXaV6k84P74cdFNS5Eo5fDODBD1Y6_HwNYfJDsFE14c253ZUEnn6R6-kZzETe-jvwf2ImVIp4jJcFiBM6urCEwDlJBZl0V-v2KJk4nl1HUPIck2X_slMQapnwlxMpdo1MxX9V45jZtuaxB-3HWdwQj3UKdggBTfcRYhpUkdt7q0-yqrrgmCBEGA-6z9UnWd0oOz_-DuZssw96xdDZdNQEMm3l6V1vGxvBWPXsC5iFkuGp_1EwiNcou0FqLQ_BdZ8DMaBF3ITICLq2XShGw_GvLpzQvklv0X1WJ3s1CMYguoS_NLxSz-J5Wvn_p3jFQzWL0xLkxif8fNcm9oNmCsx4d-87j-oOTdK0J4uHcU7QtGs2bbiGnG8qqkXIOS-p1iirsQ-B6GCSIob5iE3ufmELDlh1WFMRnxAo57InhcLk1CxMvYh6WCPrmy4OCF_wFlWFRO-MW3NY1U52PqTYgTsExIZldxVTZcRvfN6MDAYG69RKtTXjPZq7IWhsugHwpGWNSvvMx1haAwPakfAe56hz-jLfQS57&sig=Cg0ArKJSzPD4fRe7Kzqm&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.visitdubai.com/en/dubai-ready-for-a-surprise%3Futm_source%3Dprogrammatic%26utm_medium%3Ddisplay%26utm_campaign%3Dseasonalaonapac%26utm_term%3Dind-en_indiabrandambassador%26utm_content%3Dconsideration_banner728x90_OPXInmarketAll%26dclid%3D%25edclid!%26gad_source%3D7
+          - img "Advertisement" [ref=f1e5] [cursor=pointer]
+        - generic [ref=f1e6]:
+          - generic:
+            - img [ref=f1e10] [cursor=pointer]
+            - button [ref=f1e12] [cursor=pointer]:
+              - img [ref=f1e13] [cursor=pointer]
+  - generic [ref=e10]:
+    - banner [ref=e11]:
+      - link [ref=e12] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e13] [cursor=pointer]
+    - generic [ref=e16]:
+      - generic [ref=e19]:
+        - generic [ref=e22] [cursor=pointer]:
+          - generic [ref=e23] [cursor=pointer]:
+            - img [ref=e25] [cursor=pointer]
+            - text: Elements
+          - img [ref=e30] [cursor=pointer]
+        - generic [ref=e36] [cursor=pointer]:
+          - generic [ref=e37] [cursor=pointer]:
+            - img [ref=e39] [cursor=pointer]
+            - text: Forms
+          - img [ref=e45] [cursor=pointer]
+        - generic [ref=e51] [cursor=pointer]:
+          - generic [ref=e52] [cursor=pointer]:
+            - img [ref=e54] [cursor=pointer]
+            - text: Alerts, Frame & Windows
+          - img [ref=e59] [cursor=pointer]
+        - generic [ref=e65] [cursor=pointer]:
+          - generic [ref=e66] [cursor=pointer]:
+            - img [ref=e68] [cursor=pointer]
+            - text: Widgets
+          - img [ref=e73] [cursor=pointer]
+        - generic [ref=e79] [cursor=pointer]:
+          - generic [ref=e80] [cursor=pointer]:
+            - img [ref=e82] [cursor=pointer]
+            - text: Interactions
+          - img [ref=e87] [cursor=pointer]
+        - generic [ref=e91]:
+          - generic [ref=e93] [cursor=pointer]:
+            - generic [ref=e94] [cursor=pointer]:
+              - img [ref=e96] [cursor=pointer]
+              - text: Book Store Application
+            - img [ref=e101] [cursor=pointer]
+          - list [ref=e106]:
+            - listitem [ref=e107] [cursor=pointer]:
+              - img [ref=e108] [cursor=pointer]
+              - generic [ref=e110] [cursor=pointer]: Login
+            - listitem [ref=e111] [cursor=pointer]:
+              - img [ref=e112] [cursor=pointer]
+              - generic [ref=e114] [cursor=pointer]: Book Store
+            - listitem [ref=e115] [cursor=pointer]:
+              - img [ref=e116] [cursor=pointer]
+              - generic [ref=e118] [cursor=pointer]: Profile
+            - listitem [ref=e119] [cursor=pointer]:
+              - img [ref=e120] [cursor=pointer]
+              - generic [ref=e122] [cursor=pointer]: Book Store API
+      - generic [ref=e123]:
+        - iframe [ref=e126]:
+          
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - generic [ref=e130]: "Books :"
+            - generic [ref=e132]:
+              - textbox "Type to search" [ref=e133]
+              - img [ref=e137]
+            - generic [ref=e140]:
+              - generic [ref=e141]: "User Name :"
+              - generic [ref=e142]: abcdefgh
+              - button "Log out" [ref=e143] [cursor=pointer]
+          - generic [ref=e144]:
+            - grid [ref=e145]:
+              - row "Image Title Author Publisher Action" [ref=e147]:
+                - columnheader "Image" [ref=e148] [cursor=pointer]:
+                  - generic [ref=e149] [cursor=pointer]: Image
+                - columnheader "Title" [ref=e151] [cursor=pointer]:
+                  - generic [ref=e152] [cursor=pointer]: Title
+                - columnheader "Author" [ref=e154] [cursor=pointer]:
+                  - generic [ref=e155] [cursor=pointer]: Author
+                - columnheader "Publisher" [ref=e157] [cursor=pointer]:
+                  - generic [ref=e158] [cursor=pointer]: Publisher
+                - columnheader "Action" [ref=e160] [cursor=pointer]:
+                  - generic [ref=e161] [cursor=pointer]: Action
+              - generic [ref=e163]:
+                - rowgroup [ref=e164]:
+                  - row [ref=e165]:
+                    - gridcell [ref=e166]
+                    - gridcell [ref=e168]
+                    - gridcell [ref=e170]
+                    - gridcell [ref=e172]
+                    - gridcell [ref=e174]
+                - rowgroup [ref=e176]:
+                  - row [ref=e177]:
+                    - gridcell [ref=e178]
+                    - gridcell [ref=e180]
+                    - gridcell [ref=e182]
+                    - gridcell [ref=e184]
+                    - gridcell [ref=e186]
+                - rowgroup [ref=e188]:
+                  - row [ref=e189]:
+                    - gridcell [ref=e190]
+                    - gridcell [ref=e192]
+                    - gridcell [ref=e194]
+                    - gridcell [ref=e196]
+                    - gridcell [ref=e198]
+                - rowgroup [ref=e200]:
+                  - row [ref=e201]:
+                    - gridcell [ref=e202]
+                    - gridcell [ref=e204]
+                    - gridcell [ref=e206]
+                    - gridcell [ref=e208]
+                    - gridcell [ref=e210]
+                - rowgroup [ref=e212]:
+                  - row [ref=e213]:
+                    - gridcell [ref=e214]
+                    - gridcell [ref=e216]
+                    - gridcell [ref=e218]
+                    - gridcell [ref=e220]
+                    - gridcell [ref=e222]
+            - generic [ref=e225]:
+              - button "Previous" [disabled] [ref=e227]
+              - generic [ref=e228]:
+                - generic [ref=e229]:
+                  - text: Page
+                  - spinbutton "jump to page" [ref=e231]: "1"
+                  - text: of
+                  - generic [ref=e232]: "1"
+                - combobox "rows per page" [ref=e234]:
+                  - option "5 rows" [selected]
+                  - option "10 rows"
+                  - option "20 rows"
+                  - option "25 rows"
+                  - option "50 rows"
+                  - option "100 rows"
+              - button "Next" [disabled] [ref=e236]
+            - generic: No rows found
+            - generic:
+              - generic: Loading...
+          - generic [ref=e237]:
+            - button "Go To Book Store" [ref=e239] [cursor=pointer]
+            - button "Delete Account" [ref=e241] [cursor=pointer]
+            - button "Delete All Books" [ref=e243] [cursor=pointer]
+        - iframe [ref=e247]:
+          
+      - generic [ref=e252]:
+        - img "Build PlayWright tests with AI" [ref=e254] [cursor=pointer]
+        - iframe [ref=e257]:
+          
+    - contentinfo [ref=e258]:
+      - generic [ref=e259]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```

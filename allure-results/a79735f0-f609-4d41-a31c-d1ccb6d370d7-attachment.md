@@ -1,0 +1,152 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+    - iframe [ref=e9]:
+      
+  - generic [ref=e10]:
+    - banner [ref=e11]:
+      - link [ref=e12] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e13] [cursor=pointer]
+    - generic [ref=e16]:
+      - generic [ref=e19]:
+        - generic [ref=e22] [cursor=pointer]:
+          - generic [ref=e23] [cursor=pointer]:
+            - img [ref=e25] [cursor=pointer]
+            - text: Elements
+          - img [ref=e30] [cursor=pointer]
+        - generic [ref=e36] [cursor=pointer]:
+          - generic [ref=e37] [cursor=pointer]:
+            - img [ref=e39] [cursor=pointer]
+            - text: Forms
+          - img [ref=e45] [cursor=pointer]
+        - generic [ref=e51] [cursor=pointer]:
+          - generic [ref=e52] [cursor=pointer]:
+            - img [ref=e54] [cursor=pointer]
+            - text: Alerts, Frame & Windows
+          - img [ref=e59] [cursor=pointer]
+        - generic [ref=e65] [cursor=pointer]:
+          - generic [ref=e66] [cursor=pointer]:
+            - img [ref=e68] [cursor=pointer]
+            - text: Widgets
+          - img [ref=e73] [cursor=pointer]
+        - generic [ref=e79] [cursor=pointer]:
+          - generic [ref=e80] [cursor=pointer]:
+            - img [ref=e82] [cursor=pointer]
+            - text: Interactions
+          - img [ref=e87] [cursor=pointer]
+        - generic [ref=e91]:
+          - generic [ref=e93] [cursor=pointer]:
+            - generic [ref=e94] [cursor=pointer]:
+              - img [ref=e96] [cursor=pointer]
+              - text: Book Store Application
+            - img [ref=e101] [cursor=pointer]
+          - list [ref=e106]:
+            - listitem [ref=e107] [cursor=pointer]:
+              - img [ref=e108] [cursor=pointer]
+              - generic [ref=e110] [cursor=pointer]: Login
+            - listitem [ref=e111] [cursor=pointer]:
+              - img [ref=e112] [cursor=pointer]
+              - generic [ref=e114] [cursor=pointer]: Book Store
+            - listitem [ref=e115] [cursor=pointer]:
+              - img [ref=e116] [cursor=pointer]
+              - generic [ref=e118] [cursor=pointer]: Profile
+            - listitem [ref=e119] [cursor=pointer]:
+              - img [ref=e120] [cursor=pointer]
+              - generic [ref=e122] [cursor=pointer]: Book Store API
+      - generic [ref=e123]:
+        - iframe [ref=e126]:
+          
+        - generic [ref=e127]:
+          - heading "Register" [level=1] [ref=e128]
+          - generic [ref=e129]:
+            - heading "Register to Book Store" [level=4] [ref=e131]
+            - generic [ref=e132]:
+              - generic [ref=e134]: "First Name :"
+              - textbox "First Name" [ref=e136]: John
+            - generic [ref=e137]:
+              - generic [ref=e139]: "Last Name :"
+              - textbox "Last Name" [ref=e141]: Doe
+            - generic [ref=e142]:
+              - generic [ref=e144]: "UserName :"
+              - textbox "UserName" [ref=e146]: user1759674948714
+            - generic [ref=e147]:
+              - generic [ref=e149]: "Password :"
+              - textbox "Password" [active] [ref=e151]: Password@123
+            - iframe [ref=e156]:
+              - generic [ref=f3e2]:
+                - generic [ref=f3e3]:
+                  - checkbox "I'm not a robot" [ref=f3e7]
+                  - generic [ref=f3e11]: I'm not a robot
+                  - generic [ref=f3e13]:
+                    - text: reCAPTCHA is changing its terms of service.
+                    - link "Take action." [ref=f3e14] [cursor=pointer]:
+                      - /url: https://google.com/recaptcha/admin/migrate
+                - generic [ref=f3e15]:
+                  - generic [ref=f3e18]: reCAPTCHA
+                  - generic [ref=f3e19]:
+                    - link "Privacy" [ref=f3e20] [cursor=pointer]:
+                      - /url: https://www.google.com/intl/en/policies/privacy/
+                    - generic [ref=f3e21]: "-"
+                    - link "Terms" [ref=f3e22] [cursor=pointer]:
+                      - /url: https://www.google.com/intl/en/policies/terms/
+            - generic [ref=e157]:
+              - button "Register" [ref=e159] [cursor=pointer]
+              - button "Back to Login" [ref=e161] [cursor=pointer]
+      - generic [ref=e167]:
+        - img "Build PlayWright tests with AI" [ref=e169] [cursor=pointer]
+        - iframe [ref=e172]:
+          
+        - iframe [ref=e175]:
+          - generic [active] [ref=f5e1]:
+            - generic [ref=f5e4]:
+              - generic [ref=f5e5]:
+                - link "Get a Personalized Quote" [ref=f5e7] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C7NiLNILiaOH_KMCFjMwPiavq6AnrurW6gQGGm62s1hLAjbcBEAEgxvvWeWDlgoCAvA6gAcGNuroCyAEBqQKwWusFKjBIPuACAKgDAcgDCqoEgwJP0BWzDOo4fum5A2J1PIJe6EQ9vtr4_nLrt0bXjQbJnZt5yRQIlYlZUy3iNcYMdSa-dvVbVK3hdwZWDrKv74v-pWO5qLYRTWQ4Cfyeypaayk73TFLCR7Q0nLkQA6jKKIK-9u1su0t86GYJnqO0CdkVX68RhyUcqjx1hKiBCDc4xAsoI6I3lNwN_efOa_bBtM9ZLgVIWxet9YwZ5XY6R0JpdS-u-XO9DT5esdtGigHyTA0bhlXkIsmdu-z2U-RZfHYm3no4USIHA-7VOLngrXyAtMA2TOWsj9C9P0n36JxNKpfgJRrMo-gLAwRN2CulkzAJqwWgSrWLumpOJ9dKQ3ooytBnwAS4-YKI4QTgBAGIBevWnblPoAZmgAen8sXFAagH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIKQiAYRABGJ0BMgKKAjoNgECAwICAgICogAKoA0i9_cE6WO-okPqjjZAD8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQlfvfRFQ4kakYAKA5gLAcgLAaIMA5ABAaoNAklOyA0B4g0TCJbTkPqjjZADFcACgwMdiZUaneoNEwiYqJH6o42QAxXAAoMDHYmVGp3wDQKIDv___________wHYEwLQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo2MTY4NTc2NTA1uhcCOAGqGBcJAAAAACCp9kASCjYxNjg1NzY1MDUYAbIYCRICsV8YZiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI4emg-qONkAMVwAKDAx2JlRqdEAEYASAAEgLfXPD_BwE&num=1&cid=CAQSnwEAwksa0eBG3nCvS4JeAS-EJzWFX2S6OuLoKLHVeCziIFQUBYN3VF-NEGGfv1dRSxfmLn1M8OmIdH-pVdcZOYEFHmZXoqfXL4wW-cXMrAXC0aifWooAygTA-ApAdnr18ZUKWgu5sfhH0YDZXXzIFFUOnGM4r9LcRXTmyp51wubX4W6c1BALwokGYkif3qjrBoW7ViJRMm_wuqV05agi9dYYAQ&sig=AOD64_1XH-Og2Ww_NaNEx81m7pYhf_NL6w&client=ca-pub-4573231550355221&rf=4&nb=0&adurl=https://www.zoho.com/sign/get-quote.html%3Fnetwork%3Dd%26device%3Dc%26keyword%3D%26campaignid%3D21326424939%26creative%3D700753745938%26matchtype%3D%26adposition%3D%26placement%3Ddemoqa.com%26adgroup%3D163494018232%26gad_source%3D5%26gad_campaignid%3D21326424939%26gclid%3DEAIaIQobChMI4emg-qONkAMVwAKDAx2JlRqdEAEYASAAEgLfXPD_BwE
+                - link "Digital Signature Software" [ref=f5e9] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C7NiLNILiaOH_KMCFjMwPiavq6AnrurW6gQGGm62s1hLAjbcBEAEgxvvWeWDlgoCAvA6gAcGNuroCyAEBqQKwWusFKjBIPuACAKgDAcgDCqoEgwJP0BWzDOo4fum5A2J1PIJe6EQ9vtr4_nLrt0bXjQbJnZt5yRQIlYlZUy3iNcYMdSa-dvVbVK3hdwZWDrKv74v-pWO5qLYRTWQ4Cfyeypaayk73TFLCR7Q0nLkQA6jKKIK-9u1su0t86GYJnqO0CdkVX68RhyUcqjx1hKiBCDc4xAsoI6I3lNwN_efOa_bBtM9ZLgVIWxet9YwZ5XY6R0JpdS-u-XO9DT5esdtGigHyTA0bhlXkIsmdu-z2U-RZfHYm3no4USIHA-7VOLngrXyAtMA2TOWsj9C9P0n36JxNKpfgJRrMo-gLAwRN2CulkzAJqwWgSrWLumpOJ9dKQ3ooytBnwAS4-YKI4QTgBAGIBevWnblPoAZmgAen8sXFAagH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIKQiAYRABGJ0BMgKKAjoNgECAwICAgICogAKoA0i9_cE6WO-okPqjjZAD8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQlfvfRFQ4kakYAKA5gLAcgLAaIMA5ABAaoNAklOyA0B4g0TCJbTkPqjjZADFcACgwMdiZUaneoNEwiYqJH6o42QAxXAAoMDHYmVGp3wDQKIDv___________wHYEwLQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo2MTY4NTc2NTA1uhcCOAGqGBcJAAAAACCp9kASCjYxNjg1NzY1MDUYAbIYCRICsV8YZiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI4emg-qONkAMVwAKDAx2JlRqdEAEYASAAEgLfXPD_BwE&num=1&cid=CAQSnwEAwksa0eBG3nCvS4JeAS-EJzWFX2S6OuLoKLHVeCziIFQUBYN3VF-NEGGfv1dRSxfmLn1M8OmIdH-pVdcZOYEFHmZXoqfXL4wW-cXMrAXC0aifWooAygTA-ApAdnr18ZUKWgu5sfhH0YDZXXzIFFUOnGM4r9LcRXTmyp51wubX4W6c1BALwokGYkif3qjrBoW7ViJRMm_wuqV05agi9dYYAQ&sig=AOD64_1XH-Og2Ww_NaNEx81m7pYhf_NL6w&client=ca-pub-4573231550355221&rf=4&nb=0&adurl=https://www.zoho.com/sign/get-quote.html%3Fnetwork%3Dd%26device%3Dc%26keyword%3D%26campaignid%3D21326424939%26creative%3D700753745938%26matchtype%3D%26adposition%3D%26placement%3Ddemoqa.com%26adgroup%3D163494018232%26gad_source%3D5%26gad_campaignid%3D21326424939%26gclid%3DEAIaIQobChMI4emg-qONkAMVwAKDAx2JlRqdEAEYASAAEgLfXPD_BwE
+                - link "Securely eSign documents online in just a few simple steps. Free enterprise trial!" [ref=f5e11] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C7NiLNILiaOH_KMCFjMwPiavq6AnrurW6gQGGm62s1hLAjbcBEAEgxvvWeWDlgoCAvA6gAcGNuroCyAEBqQKwWusFKjBIPuACAKgDAcgDCqoEgwJP0BWzDOo4fum5A2J1PIJe6EQ9vtr4_nLrt0bXjQbJnZt5yRQIlYlZUy3iNcYMdSa-dvVbVK3hdwZWDrKv74v-pWO5qLYRTWQ4Cfyeypaayk73TFLCR7Q0nLkQA6jKKIK-9u1su0t86GYJnqO0CdkVX68RhyUcqjx1hKiBCDc4xAsoI6I3lNwN_efOa_bBtM9ZLgVIWxet9YwZ5XY6R0JpdS-u-XO9DT5esdtGigHyTA0bhlXkIsmdu-z2U-RZfHYm3no4USIHA-7VOLngrXyAtMA2TOWsj9C9P0n36JxNKpfgJRrMo-gLAwRN2CulkzAJqwWgSrWLumpOJ9dKQ3ooytBnwAS4-YKI4QTgBAGIBevWnblPoAZmgAen8sXFAagH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIKQiAYRABGJ0BMgKKAjoNgECAwICAgICogAKoA0i9_cE6WO-okPqjjZAD8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQlfvfRFQ4kakYAKA5gLAcgLAaIMA5ABAaoNAklOyA0B4g0TCJbTkPqjjZADFcACgwMdiZUaneoNEwiYqJH6o42QAxXAAoMDHYmVGp3wDQKIDv___________wHYEwLQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo2MTY4NTc2NTA1uhcCOAGqGBcJAAAAACCp9kASCjYxNjg1NzY1MDUYAbIYCRICsV8YZiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI4emg-qONkAMVwAKDAx2JlRqdEAEYASAAEgLfXPD_BwE&num=1&cid=CAQSnwEAwksa0eBG3nCvS4JeAS-EJzWFX2S6OuLoKLHVeCziIFQUBYN3VF-NEGGfv1dRSxfmLn1M8OmIdH-pVdcZOYEFHmZXoqfXL4wW-cXMrAXC0aifWooAygTA-ApAdnr18ZUKWgu5sfhH0YDZXXzIFFUOnGM4r9LcRXTmyp51wubX4W6c1BALwokGYkif3qjrBoW7ViJRMm_wuqV05agi9dYYAQ&sig=AOD64_1XH-Og2Ww_NaNEx81m7pYhf_NL6w&client=ca-pub-4573231550355221&rf=4&nb=7&adurl=https://www.zoho.com/sign/get-quote.html%3Fnetwork%3Dd%26device%3Dc%26keyword%3D%26campaignid%3D21326424939%26creative%3D700753745938%26matchtype%3D%26adposition%3D%26placement%3Ddemoqa.com%26adgroup%3D163494018232%26gad_source%3D5%26gad_campaignid%3D21326424939%26gclid%3DEAIaIQobChMI4emg-qONkAMVwAKDAx2JlRqdEAEYASAAEgLfXPD_BwE
+                  - text: Securely eSign documents online in just
+                  - text: a few simple steps. Free enterprise trial!
+                - link "zoho.com" [ref=f5e13] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C7NiLNILiaOH_KMCFjMwPiavq6AnrurW6gQGGm62s1hLAjbcBEAEgxvvWeWDlgoCAvA6gAcGNuroCyAEBqQKwWusFKjBIPuACAKgDAcgDCqoEgwJP0BWzDOo4fum5A2J1PIJe6EQ9vtr4_nLrt0bXjQbJnZt5yRQIlYlZUy3iNcYMdSa-dvVbVK3hdwZWDrKv74v-pWO5qLYRTWQ4Cfyeypaayk73TFLCR7Q0nLkQA6jKKIK-9u1su0t86GYJnqO0CdkVX68RhyUcqjx1hKiBCDc4xAsoI6I3lNwN_efOa_bBtM9ZLgVIWxet9YwZ5XY6R0JpdS-u-XO9DT5esdtGigHyTA0bhlXkIsmdu-z2U-RZfHYm3no4USIHA-7VOLngrXyAtMA2TOWsj9C9P0n36JxNKpfgJRrMo-gLAwRN2CulkzAJqwWgSrWLumpOJ9dKQ3ooytBnwAS4-YKI4QTgBAGIBevWnblPoAZmgAen8sXFAagH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIKQiAYRABGJ0BMgKKAjoNgECAwICAgICogAKoA0i9_cE6WO-okPqjjZAD8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQlfvfRFQ4kakYAKA5gLAcgLAaIMA5ABAaoNAklOyA0B4g0TCJbTkPqjjZADFcACgwMdiZUaneoNEwiYqJH6o42QAxXAAoMDHYmVGp3wDQKIDv___________wHYEwLQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo2MTY4NTc2NTA1uhcCOAGqGBcJAAAAACCp9kASCjYxNjg1NzY1MDUYAbIYCRICsV8YZiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI4emg-qONkAMVwAKDAx2JlRqdEAEYASAAEgLfXPD_BwE&num=1&cid=CAQSnwEAwksa0eBG3nCvS4JeAS-EJzWFX2S6OuLoKLHVeCziIFQUBYN3VF-NEGGfv1dRSxfmLn1M8OmIdH-pVdcZOYEFHmZXoqfXL4wW-cXMrAXC0aifWooAygTA-ApAdnr18ZUKWgu5sfhH0YDZXXzIFFUOnGM4r9LcRXTmyp51wubX4W6c1BALwokGYkif3qjrBoW7ViJRMm_wuqV05agi9dYYAQ&sig=AOD64_1XH-Og2Ww_NaNEx81m7pYhf_NL6w&client=ca-pub-4573231550355221&rf=4&nb=1&adurl=https://www.zoho.com/sign/get-quote.html%3Fnetwork%3Dd%26device%3Dc%26keyword%3D%26campaignid%3D21326424939%26creative%3D700753745938%26matchtype%3D%26adposition%3D%26placement%3Ddemoqa.com%26adgroup%3D163494018232%26gad_source%3D5%26gad_campaignid%3D21326424939%26gclid%3DEAIaIQobChMI4emg-qONkAMVwAKDAx2JlRqdEAEYASAAEgLfXPD_BwE
+              - link "OPEN" [ref=f5e17] [cursor=pointer]:
+                - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C7NiLNILiaOH_KMCFjMwPiavq6AnrurW6gQGGm62s1hLAjbcBEAEgxvvWeWDlgoCAvA6gAcGNuroCyAEBqQKwWusFKjBIPuACAKgDAcgDCqoEgwJP0BWzDOo4fum5A2J1PIJe6EQ9vtr4_nLrt0bXjQbJnZt5yRQIlYlZUy3iNcYMdSa-dvVbVK3hdwZWDrKv74v-pWO5qLYRTWQ4Cfyeypaayk73TFLCR7Q0nLkQA6jKKIK-9u1su0t86GYJnqO0CdkVX68RhyUcqjx1hKiBCDc4xAsoI6I3lNwN_efOa_bBtM9ZLgVIWxet9YwZ5XY6R0JpdS-u-XO9DT5esdtGigHyTA0bhlXkIsmdu-z2U-RZfHYm3no4USIHA-7VOLngrXyAtMA2TOWsj9C9P0n36JxNKpfgJRrMo-gLAwRN2CulkzAJqwWgSrWLumpOJ9dKQ3ooytBnwAS4-YKI4QTgBAGIBevWnblPoAZmgAen8sXFAagH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIKQiAYRABGJ0BMgKKAjoNgECAwICAgICogAKoA0i9_cE6WO-okPqjjZAD8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQlfvfRFQ4kakYAKA5gLAcgLAaIMA5ABAaoNAklOyA0B4g0TCJbTkPqjjZADFcACgwMdiZUaneoNEwiYqJH6o42QAxXAAoMDHYmVGp3wDQKIDv___________wHYEwLQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo2MTY4NTc2NTA1uhcCOAGqGBcJAAAAACCp9kASCjYxNjg1NzY1MDUYAbIYCRICsV8YZiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI4emg-qONkAMVwAKDAx2JlRqdEAEYASAAEgLfXPD_BwE&num=1&cid=CAQSnwEAwksa0eBG3nCvS4JeAS-EJzWFX2S6OuLoKLHVeCziIFQUBYN3VF-NEGGfv1dRSxfmLn1M8OmIdH-pVdcZOYEFHmZXoqfXL4wW-cXMrAXC0aifWooAygTA-ApAdnr18ZUKWgu5sfhH0YDZXXzIFFUOnGM4r9LcRXTmyp51wubX4W6c1BALwokGYkif3qjrBoW7ViJRMm_wuqV05agi9dYYAQ&sig=AOD64_1XH-Og2Ww_NaNEx81m7pYhf_NL6w&client=ca-pub-4573231550355221&rf=4&nb=8&adurl=https://www.zoho.com/sign/get-quote.html%3Fnetwork%3Dd%26device%3Dc%26keyword%3D%26campaignid%3D21326424939%26creative%3D700753745938%26matchtype%3D%26adposition%3D%26placement%3Ddemoqa.com%26adgroup%3D163494018232%26gad_source%3D5%26gad_campaignid%3D21326424939%26gclid%3DEAIaIQobChMI4emg-qONkAMVwAKDAx2JlRqdEAEYASAAEgLfXPD_BwE
+                - generic [ref=f5e19] [cursor=pointer]: OPEN
+                - img [ref=f5e20] [cursor=pointer]
+            - generic [ref=f5e22]:
+              - link [ref=f5e24] [cursor=pointer]:
+                - /url: https://adssettings.google.com/whythisad?source=display&reasons=AaI7VA2c9iUa9pSEibyFevOIn6cC0fy3uLUaHdy-gB64x1pVmzH2F2oKRU2QZDHMdpb9_5oipM8VdkIIaNVaq3htcYvP3xGaeqJhKRvleixdJx-ia-gfzIq75RWVUth103gH6JEl1yoEv6JVK7h1LxDI4hYl_80nt6ZkWYE-s17Fa_SIJW6hYfusJJ38YJzY1VUWbNZ_APGeidlr_EhHGDehhQa5ZNdAk01EuokT76nM_MNmrEyg9twyXc0fv2H9h4nlHU4VMDR5Iqc-MwEDQ168XoaAtSwgL2KtxoI7AYPDKuUaQJOy9WrSJ_GYyPmGd7lP1BoJGWPR9jIVkKtPg8rr14MyubqLnyQLrcUT76Y-asT6sYlsOlX-otlY8EhCR3yNOBcYlSbzMKJwyWg9MM8yiHKc5gx-yegl9xeU80xiVQ5xcLDv_NbVREY6vqJQ4byDSfehORB3FJK8_HmXBmVEbBh_47Hpv5sN234FMY1jec3YdijGcv0-O4qqOQVcZJI7B_4iQTxnPxra795IxxMWobjqc5qzW_etDpmKxTNzGWubhJviJboYLCvrcnPX7wfLWB3S-25jEPLpVHToP2cSfLsxLxyT8CJP181qDhKHNQDDWLBaU4-BmifulVQ1RIR57c4FscHDcFvNSzoSYyzHhM4dzuJB4xxO1HvGnbV4ab9R4EXEI9pqu5900mMz5rctz1AmXsb4hs_fZ3Y-SK5IeaadXFy8nL37RSy1FNt-VhFnoK6aL7ADUTRul8AbyvP85LuxR0QndlFMyHHd86jvE07EI5W_Z8gW76bRqpVL-kdZ3LQaseyVa6-1goGW0cgLg_htpJHapp8SP1weIG-LE68NokwoP5R2cJW9t2IYuU55yE1DGhK957a3T7D3rE6mc_2F_BxaFjPNL8I730qiGiqFad1Hh094wL5gABXnAMqPQ31W8s6KqAgD5Gmro_IoM3QoutjXLTbSiYbaP9rafLFZpWTTqiWCf_2UhymsnfMpscPuOMOOYssAGA62HRe0oFEmLEcNp3uMtbNl9gefrG-safJm8zCCGQqRQuCcGDy6hPyQ--_9pS6D2-49U4hsGwzU4otT_htjFIP5xNfal1AHgARMudW285iztyslwUQytuhwDbm2J1y61zKx6EHfgZSk6w-92PLMojQoMsuzYpX96DcCUaqaxEECKP01dg-wR6QHwm_Q9_xKOFMGX3hARPix4MLUk95y1-IDY56jKV2haO2-bJBIxMbMUhuQgFMNdG3EU5kFfOCdVKMMqD30DjI_nOAxUhI6-cRUjh4vhLaYMQUu3eVhK1-gpMBLEe--O92iTCOl5pqUJr6El-ROJ5BlHHRPPvUJy4PshWPbSIj_fq5_Xr93xjmwttUV_m2_0FqUYdVdc1wNfJqG9935LgAbME5Q3LY9scqoMs6lLiE-AMrt60Hjrg7DWbrlpHjEIUIRVBoaI34UEqpFJdPWK_uRyj3f7QDd2pgrHud5NAMiL3E9VpwsIYadBN2GQvzxAcWKMOCXBV4PS45iNvZsKNwcGw3lznRQAPlNnzEbTbQS0fZOUxOqoftbP1x20VRDmFNAvIBKq1ABHNzJGle8aoPVs7HDTwB4UIv-fT05BsWqxYcJqpWJGiZ_biy48Q9L_5Mq6vb7-qlMX6szg2dA31eiRu8DUK9FJY8ULfR40eymoRIM3nP9r_YeDQlM_IPXxHU5N9dRo_x-Di1sDWtglGQSeCZGcWToFEIPCl6CPcy8UiIJaKUQTARsZ6r5n-9FifhYEnO5ETefdBYzOrmi8Rw_IYeI-w8RCuOYVoa6fJMFK2813qdGxdQWZrMNhqqdJfz6eA5IAdbRYUr5uNyNpEab1C3lueICy5dNhZJqSmbph0fW61I0o9egW-W-r77D01sNHGVfsenYt1irgcOfB-1dQrzpsmBynwEw5_TrHNZujtAthgs_q8R9j3bKR7k8oeCvoGA12-nbRFXRr_B5T3BZ95016PGoUnVWVpbuTpLQP5ONz2Uk7wfYyJFJ5aL5d5ad107i59_rK6GvsRyBv-RyAYLKtBQ6vFZrTqbJHxNcIVQaMuxICyG19AEn2GPK61ZtYrlaoIsmIUiqhTgUbRzraSn6hRTugCOq7f9ADFZluOKCI9e_owhPK-JgWiYpjz8vOGAhUtFG0WL3DstWeO_qIIiIyCBhvaRJQCncHaqjAKB8eeeg1nXITEjcKP0UeB7NJpra89A9yuB4ln-JrwlCHL9EfPUYWR7sKmC8n0n3VRLhtUNxjARupkcJMaghi9lgpdRIxGJPXwiSK7BZNqEpm5SnWBvDo9ZY8Rp-Jm_hjwHelSLT_hzyBxBeieS8wWAWazlNRCSX6Z96xA&opi=122715837
+                - img [ref=f5e26] [cursor=pointer]
+              - link [ref=f5e28] [cursor=pointer]:
+                - /url: https://adssettings.google.com/whythisad?source=display&reasons=AaI7VA2c9iUa9pSEibyFevOIn6cC0fy3uLUaHdy-gB64x1pVmzH2F2oKRU2QZDHMdpb9_5oipM8VdkIIaNVaq3htcYvP3xGaeqJhKRvleixdJx-ia-gfzIq75RWVUth103gH6JEl1yoEv6JVK7h1LxDI4hYl_80nt6ZkWYE-s17Fa_SIJW6hYfusJJ38YJzY1VUWbNZ_APGeidlr_EhHGDehhQa5ZNdAk01EuokT76nM_MNmrEyg9twyXc0fv2H9h4nlHU4VMDR5Iqc-MwEDQ168XoaAtSwgL2KtxoI7AYPDKuUaQJOy9WrSJ_GYyPmGd7lP1BoJGWPR9jIVkKtPg8rr14MyubqLnyQLrcUT76Y-asT6sYlsOlX-otlY8EhCR3yNOBcYlSbzMKJwyWg9MM8yiHKc5gx-yegl9xeU80xiVQ5xcLDv_NbVREY6vqJQ4byDSfehORB3FJK8_HmXBmVEbBh_47Hpv5sN234FMY1jec3YdijGcv0-O4qqOQVcZJI7B_4iQTxnPxra795IxxMWobjqc5qzW_etDpmKxTNzGWubhJviJboYLCvrcnPX7wfLWB3S-25jEPLpVHToP2cSfLsxLxyT8CJP181qDhKHNQDDWLBaU4-BmifulVQ1RIR57c4FscHDcFvNSzoSYyzHhM4dzuJB4xxO1HvGnbV4ab9R4EXEI9pqu5900mMz5rctz1AmXsb4hs_fZ3Y-SK5IeaadXFy8nL37RSy1FNt-VhFnoK6aL7ADUTRul8AbyvP85LuxR0QndlFMyHHd86jvE07EI5W_Z8gW76bRqpVL-kdZ3LQaseyVa6-1goGW0cgLg_htpJHapp8SP1weIG-LE68NokwoP5R2cJW9t2IYuU55yE1DGhK957a3T7D3rE6mc_2F_BxaFjPNL8I730qiGiqFad1Hh094wL5gABXnAMqPQ31W8s6KqAgD5Gmro_IoM3QoutjXLTbSiYbaP9rafLFZpWTTqiWCf_2UhymsnfMpscPuOMOOYssAGA62HRe0oFEmLEcNp3uMtbNl9gefrG-safJm8zCCGQqRQuCcGDy6hPyQ--_9pS6D2-49U4hsGwzU4otT_htjFIP5xNfal1AHgARMudW285iztyslwUQytuhwDbm2J1y61zKx6EHfgZSk6w-92PLMojQoMsuzYpX96DcCUaqaxEECKP01dg-wR6QHwm_Q9_xKOFMGX3hARPix4MLUk95y1-IDY56jKV2haO2-bJBIxMbMUhuQgFMNdG3EU5kFfOCdVKMMqD30DjI_nOAxUhI6-cRUjh4vhLaYMQUu3eVhK1-gpMBLEe--O92iTCOl5pqUJr6El-ROJ5BlHHRPPvUJy4PshWPbSIj_fq5_Xr93xjmwttUV_m2_0FqUYdVdc1wNfJqG9935LgAbME5Q3LY9scqoMs6lLiE-AMrt60Hjrg7DWbrlpHjEIUIRVBoaI34UEqpFJdPWK_uRyj3f7QDd2pgrHud5NAMiL3E9VpwsIYadBN2GQvzxAcWKMOCXBV4PS45iNvZsKNwcGw3lznRQAPlNnzEbTbQS0fZOUxOqoftbP1x20VRDmFNAvIBKq1ABHNzJGle8aoPVs7HDTwB4UIv-fT05BsWqxYcJqpWJGiZ_biy48Q9L_5Mq6vb7-qlMX6szg2dA31eiRu8DUK9FJY8ULfR40eymoRIM3nP9r_YeDQlM_IPXxHU5N9dRo_x-Di1sDWtglGQSeCZGcWToFEIPCl6CPcy8UiIJaKUQTARsZ6r5n-9FifhYEnO5ETefdBYzOrmi8Rw_IYeI-w8RCuOYVoa6fJMFK2813qdGxdQWZrMNhqqdJfz6eA5IAdbRYUr5uNyNpEab1C3lueICy5dNhZJqSmbph0fW61I0o9egW-W-r77D01sNHGVfsenYt1irgcOfB-1dQrzpsmBynwEw5_TrHNZujtAthgs_q8R9j3bKR7k8oeCvoGA12-nbRFXRr_B5T3BZ95016PGoUnVWVpbuTpLQP5ONz2Uk7wfYyJFJ5aL5d5ad107i59_rK6GvsRyBv-RyAYLKtBQ6vFZrTqbJHxNcIVQaMuxICyG19AEn2GPK61ZtYrlaoIsmIUiqhTgUbRzraSn6hRTugCOq7f9ADFZluOKCI9e_owhPK-JgWiYpjz8vOGAhUtFG0WL3DstWeO_qIIiIyCBhvaRJQCncHaqjAKB8eeeg1nXITEjcKP0UeB7NJpra89A9yuB4ln-JrwlCHL9EfPUYWR7sKmC8n0n3VRLhtUNxjARupkcJMaghi9lgpdRIxGJPXwiSK7BZNqEpm5SnWBvDo9ZY8Rp-Jm_hjwHelSLT_hzyBxBeieS8wWAWazlNRCSX6Z96xA&opi=122715837
+                - img [ref=f5e30] [cursor=pointer]
+            - img [ref=f5e33] [cursor=pointer]
+            - generic [ref=f5e44]:
+              - img [ref=f5e47]
+              - generic [ref=f5e50]:
+                - text: Ads by
+                - img [ref=f5e51]
+              - generic [ref=f5e53]:
+                - generic [ref=f5e56] [cursor=pointer]: Send feedback
+                - link [ref=f5e58] [cursor=pointer]:
+                  - /url: https://adssettings.google.com/whythisad?source=display&reasons=AaI7VA2c9iUa9pSEibyFevOIn6cC0fy3uLUaHdy-gB64x1pVmzH2F2oKRU2QZDHMdpb9_5oipM8VdkIIaNVaq3htcYvP3xGaeqJhKRvleixdJx-ia-gfzIq75RWVUth103gH6JEl1yoEv6JVK7h1LxDI4hYl_80nt6ZkWYE-s17Fa_SIJW6hYfusJJ38YJzY1VUWbNZ_APGeidlr_EhHGDehhQa5ZNdAk01EuokT76nM_MNmrEyg9twyXc0fv2H9h4nlHU4VMDR5Iqc-MwEDQ168XoaAtSwgL2KtxoI7AYPDKuUaQJOy9WrSJ_GYyPmGd7lP1BoJGWPR9jIVkKtPg8rr14MyubqLnyQLrcUT76Y-asT6sYlsOlX-otlY8EhCR3yNOBcYlSbzMKJwyWg9MM8yiHKc5gx-yegl9xeU80xiVQ5xcLDv_NbVREY6vqJQ4byDSfehORB3FJK8_HmXBmVEbBh_47Hpv5sN234FMY1jec3YdijGcv0-O4qqOQVcZJI7B_4iQTxnPxra795IxxMWobjqc5qzW_etDpmKxTNzGWubhJviJboYLCvrcnPX7wfLWB3S-25jEPLpVHToP2cSfLsxLxyT8CJP181qDhKHNQDDWLBaU4-BmifulVQ1RIR57c4FscHDcFvNSzoSYyzHhM4dzuJB4xxO1HvGnbV4ab9R4EXEI9pqu5900mMz5rctz1AmXsb4hs_fZ3Y-SK5IeaadXFy8nL37RSy1FNt-VhFnoK6aL7ADUTRul8AbyvP85LuxR0QndlFMyHHd86jvE07EI5W_Z8gW76bRqpVL-kdZ3LQaseyVa6-1goGW0cgLg_htpJHapp8SP1weIG-LE68NokwoP5R2cJW9t2IYuU55yE1DGhK957a3T7D3rE6mc_2F_BxaFjPNL8I730qiGiqFad1Hh094wL5gABXnAMqPQ31W8s6KqAgD5Gmro_IoM3QoutjXLTbSiYbaP9rafLFZpWTTqiWCf_2UhymsnfMpscPuOMOOYssAGA62HRe0oFEmLEcNp3uMtbNl9gefrG-safJm8zCCGQqRQuCcGDy6hPyQ--_9pS6D2-49U4hsGwzU4otT_htjFIP5xNfal1AHgARMudW285iztyslwUQytuhwDbm2J1y61zKx6EHfgZSk6w-92PLMojQoMsuzYpX96DcCUaqaxEECKP01dg-wR6QHwm_Q9_xKOFMGX3hARPix4MLUk95y1-IDY56jKV2haO2-bJBIxMbMUhuQgFMNdG3EU5kFfOCdVKMMqD30DjI_nOAxUhI6-cRUjh4vhLaYMQUu3eVhK1-gpMBLEe--O92iTCOl5pqUJr6El-ROJ5BlHHRPPvUJy4PshWPbSIj_fq5_Xr93xjmwttUV_m2_0FqUYdVdc1wNfJqG9935LgAbME5Q3LY9scqoMs6lLiE-AMrt60Hjrg7DWbrlpHjEIUIRVBoaI34UEqpFJdPWK_uRyj3f7QDd2pgrHud5NAMiL3E9VpwsIYadBN2GQvzxAcWKMOCXBV4PS45iNvZsKNwcGw3lznRQAPlNnzEbTbQS0fZOUxOqoftbP1x20VRDmFNAvIBKq1ABHNzJGle8aoPVs7HDTwB4UIv-fT05BsWqxYcJqpWJGiZ_biy48Q9L_5Mq6vb7-qlMX6szg2dA31eiRu8DUK9FJY8ULfR40eymoRIM3nP9r_YeDQlM_IPXxHU5N9dRo_x-Di1sDWtglGQSeCZGcWToFEIPCl6CPcy8UiIJaKUQTARsZ6r5n-9FifhYEnO5ETefdBYzOrmi8Rw_IYeI-w8RCuOYVoa6fJMFK2813qdGxdQWZrMNhqqdJfz6eA5IAdbRYUr5uNyNpEab1C3lueICy5dNhZJqSmbph0fW61I0o9egW-W-r77D01sNHGVfsenYt1irgcOfB-1dQrzpsmBynwEw5_TrHNZujtAthgs_q8R9j3bKR7k8oeCvoGA12-nbRFXRr_B5T3BZ95016PGoUnVWVpbuTpLQP5ONz2Uk7wfYyJFJ5aL5d5ad107i59_rK6GvsRyBv-RyAYLKtBQ6vFZrTqbJHxNcIVQaMuxICyG19AEn2GPK61ZtYrlaoIsmIUiqhTgUbRzraSn6hRTugCOq7f9ADFZluOKCI9e_owhPK-JgWiYpjz8vOGAhUtFG0WL3DstWeO_qIIiIyCBhvaRJQCncHaqjAKB8eeeg1nXITEjcKP0UeB7NJpra89A9yuB4ln-JrwlCHL9EfPUYWR7sKmC8n0n3VRLhtUNxjARupkcJMaghi9lgpdRIxGJPXwiSK7BZNqEpm5SnWBvDo9ZY8Rp-Jm_hjwHelSLT_hzyBxBeieS8wWAWazlNRCSX6Z96xA&opi=122715837
+                  - generic [ref=f5e59] [cursor=pointer]:
+                    - text: Why this ad?
+                    - img [ref=f5e60] [cursor=pointer]
+            - generic [ref=f5e62]:
+              - generic [ref=f5e65] [cursor=pointer]: Not interested in this ad
+              - generic [ref=f5e68] [cursor=pointer]: Ad was inappropriate
+              - generic [ref=f5e71] [cursor=pointer]: Seen this ad multiple times
+              - generic [ref=f5e74] [cursor=pointer]: Ad covered content
+            - generic [ref=f5e80]: Thanks. Feedback improves Google ads
+            - generic [ref=f5e86]:
+              - text: Ad closed by
+              - img [ref=f5e87]
+    - contentinfo [ref=e176]:
+      - generic [ref=e177]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```

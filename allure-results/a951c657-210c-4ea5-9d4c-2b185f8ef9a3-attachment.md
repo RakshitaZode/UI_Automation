@@ -1,0 +1,155 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+    - iframe [ref=e9]:
+      - generic [ref=f1e2]:
+        - link "Advertisement" [ref=f1e4] [cursor=pointer]:
+          - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsvBm_ckMtnko-ol8NDvPui2X-YxdceJCMa6Svn3xrtxoBD5unURmr5Nw6TM1S_5tGu7LJS5GMlgZantbACLIBEYfZYPTENDIZexRYp8hOp95Dj06GrC0YDl8PtXldLwWX4JEH3Mg1QkNomX1avZ_zr6xClL4lhl-sulmgbnQKFNcGDuXhSTwcsFCQWarrZwqD_ul_YNbxCOLBqzDzUfZpcbEdj9cllEBXlcnfhxvPGn97TdZKT7v830WZ8MnRbZU7dszLj4cAHGEI_usv5UDcdQ_ADecJyrisKM3Ghh2wvWJzNHcdNZVVUTojoa_PVhYHIZ0DTJnG3AjGpNMHWpyXN8nYTBThJtNMFXeZWd6UwugzU-6j4-dNKFwl_q0VU8HzWG4GcLZXXV-FVyZJzCbFo8ig7Af6PLEQ60x6iPBVEMUk5Mwk2kkQpvmS-G0ihgSxEri4m-bhsEKx6XuhyD-mS4XqqmJAnRRnX0IN2W4ncPhi2DkUYAHHTuX_Le4Y4s1MHLe2vwaYXfSmIeWjcBuenZHVkKcFO85jrcwUWQD-Rl6q9jvBCvJ0zQhIo4FEHfR-iVcdifBbnubLrZJO95imgs2mKJ-VvH9qxErfaah0xGtN-g90pY4XHtfHfjgMpTJgJQnpnHLjStGsWWTmm5trfKUt7Mw-OZV67ryotr1lTN15SEu7Ew8xMI7VZDTlwVZqoIQg-i4rpDFFQvWw_YypYP3gzBAhSh2xWARvuo4_Lrk85d0NgIxGoiIIZ5OZZR2yrzTNhMY4w7K_Xm1U5QucQ5jF8sUL6twujmr6i_6rZ4_meN9ErZ2AS4z9caUYBh86jWJbGIK4JJ_WsJTk7j7AguLxUdxQiRev5wpnja2r2_m97QFH3bM6UTZT2549cI8zcUQhqMr0mM9jdbxe-depOcQ4pz2QpVYXeI7eeY5bwhNjpgS2UVWkHFqcDMmdAEnk764z0lFZaNrE5nhRKVsXs3kW-DjT8yKyiarQ2kWL9i9NXeogj2aJB5yU6eICiY5XJplCa_m-gMjgFYzlWX0y89k_RrL91_UBe4qg0Qn1GCcRzZELI-pGumYOUGaUrnjoH1tViLxOEr9D0WK3_zgx5Q4tknodlprcu2weRzWo4V4MfMDLzQhGQq-sHg4FQvowcYOmzhN1cUPd_QQFT-5geIApmv6Cof5o5xCSaur2DvpsnQAscAYhf4_bojKTRI5Ad8LqRsJfGfxXbimQeKCsJIYUwR3fQOGGIZdVFQTrEeKlJqFxbEmQuXQ7P680M4Bx5HlRbJWJtwyIMmHZ_dFoQqv_h5yheG_az5ThLPKprTPa3mw8ubzDUfpmzs2EWECh6gqBbvDFbOqEeYUbgsxM9V8EF7pebg-M839SbCo1f1rMDwiIQZiQO4WNmK-bhfW5v4agmHpFZXRYd5PopDQo3gRUIaSPSxt1N0iiTv1lwhCi935rFuzpJS60RNHJjHFyyYqegtC20LN2yCOm41TzsSMuuaVkURCtL2sIYpojc2Nv1nncFUXPzaUbXpS9wwnitGfcCVal5uc_rwp0WyvPLg3ESh27gUBdRb-xHKvSuESFUS88iYeb5Ge9bTMSvcgyx3sJLr5JCfsusIaHuUfpL1O-2-iwpWzt27-ZrcdlkXqMRCQLZp8XALnSZ9mtdx3HF55IMK6WhkBAW6fhcbb7E6vvRroXJCH7HHiP6KOi6biWCe_Jlay04vqaxf4D5IV8BuNlJf6_Tqbs-W2m0UMJtgWKMvAQrENtOeL-7ir0PTaQnzdm-BUSJynCNaEaSJk_6vfaYd_PjwPYHq487EZdUvaWFH4R0CkYhxCTMVrSJJ7cV8gaAP_vUWmklTP_gmDKX4JEbhAS0JQPtmf54AMrjZQ7FGded2P2yVLN4PLH_rfNuhCaQtXeEGRjkkHy2h4qPQ&sai=AMfl-YQtiIaCOrL8Xnd5Il8pH68eN99rnh0ADcfYPZ9KcdzYtfv7xiU2yuji31PSie0Yq5AwhHkXhby_MtSlhjYd0peJRrgG6XGrAAMXTvEcsk3QG7m5HFDGslIxxe5fJuIQ_iRApuF5kv4cpM-WqQUB75RVUKH4OK3uzdtiiJlnJHf4BHVEQBGGF9NcXMOQiaZpmfQvhUQmizdEYx3OjfW434QQ5lVteGfDjLLbIxplmaLZNhn-01TBsIoxislGQpjcZuz3a5Z5r3IIBBxafr7H0OkCtvDhnoHAWch2TjUepf5i_MR6xHeGOISaOC_PwFERfq2Qbf6Fr0Cv60Yl6nD02Saa4WfVcXdJDK55Ywcd99omX8Adg2LDKNErtV0NA4gDNTaJnhFvU6mwR5qY2eeoR4pCZe37QXvGw185c92eLgCDLW3yLheZpYOzca2IxzYIsCvtLg0Bi84xnRpgp2mjT4_OMLBCqqnQeiZDe1yJKytjW6pIJnl6iFCackBa50qhgAapQyPBYtC8rZgUf5upsaugwtzmBDpYBQhXxjEJQQoZ8Ab6TPvEwtgIzmLk-tX_gGiz8vZT1ACQMNlDRJNHUBzVW3HkZiifHYANpA&sig=Cg0ArKJSzLxy5WFEzwvI&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.visitdubai.com/en/dubai-ready-for-a-surprise%3Futm_source%3Dprogrammatic%26utm_medium%3Ddisplay%26utm_campaign%3Dseasonalaonapac%26utm_term%3Dind-en_apacfamily%26utm_content%3Dconversion_banner728x90_OPXCADubai%26dclid%3D%25edclid!%26gad_source%3D7
+          - img "Advertisement" [ref=f1e5] [cursor=pointer]
+        - generic [ref=f1e6]:
+          - generic:
+            - img [ref=f1e10] [cursor=pointer]
+            - button [ref=f1e12] [cursor=pointer]:
+              - img [ref=f1e13] [cursor=pointer]
+  - generic [ref=e10]:
+    - banner [ref=e11]:
+      - link [ref=e12] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e13] [cursor=pointer]
+    - generic [ref=e16]:
+      - generic [ref=e19]:
+        - generic [ref=e22] [cursor=pointer]:
+          - generic [ref=e23] [cursor=pointer]:
+            - img [ref=e25] [cursor=pointer]
+            - text: Elements
+          - img [ref=e30] [cursor=pointer]
+        - generic [ref=e34]:
+          - generic [ref=e36] [cursor=pointer]:
+            - generic [ref=e37] [cursor=pointer]:
+              - img [ref=e39] [cursor=pointer]
+              - text: Forms
+            - img [ref=e45] [cursor=pointer]
+          - list [ref=e50]:
+            - listitem [ref=e51] [cursor=pointer]:
+              - img [ref=e52] [cursor=pointer]
+              - generic [ref=e54] [cursor=pointer]: Practice Form
+        - generic [ref=e57] [cursor=pointer]:
+          - generic [ref=e58] [cursor=pointer]:
+            - img [ref=e60] [cursor=pointer]
+            - text: Alerts, Frame & Windows
+          - img [ref=e65] [cursor=pointer]
+        - generic [ref=e71] [cursor=pointer]:
+          - generic [ref=e72] [cursor=pointer]:
+            - img [ref=e74] [cursor=pointer]
+            - text: Widgets
+          - img [ref=e79] [cursor=pointer]
+        - generic [ref=e85] [cursor=pointer]:
+          - generic [ref=e86] [cursor=pointer]:
+            - img [ref=e88] [cursor=pointer]
+            - text: Interactions
+          - img [ref=e93] [cursor=pointer]
+        - generic [ref=e99] [cursor=pointer]:
+          - generic [ref=e100] [cursor=pointer]:
+            - img [ref=e102] [cursor=pointer]
+            - text: Book Store Application
+          - img [ref=e107] [cursor=pointer]
+      - generic [ref=e111]:
+        - iframe [ref=e114]:
+          
+        - generic [ref=e115]:
+          - heading "Practice Form" [level=1] [ref=e116]
+          - heading "Student Registration Form" [level=5] [ref=e117]
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - generic [ref=e121]: Name
+              - textbox "First Name" [ref=e123]: John
+              - textbox "Last Name" [ref=e126]: Doe
+            - generic [ref=e127]:
+              - generic [ref=e129]: Email
+              - textbox "name@example.com" [ref=e131]: john.doe@test.com
+            - generic [ref=e132]:
+              - generic [ref=e133]: Gender
+              - generic [ref=e134]:
+                - generic [ref=e135]:
+                  - radio "Male" [checked] [ref=e136]
+                  - generic [ref=e137]: Male
+                - generic [ref=e138]:
+                  - radio "Female" [ref=e139]
+                  - generic [ref=e140]: Female
+                - generic [ref=e141]:
+                  - radio "Other" [ref=e142]
+                  - generic [ref=e143]: Other
+            - generic [ref=e144]:
+              - generic [ref=e146]:
+                - text: Mobile
+                - generic [ref=e147]: (10 Digits)
+              - textbox "Mobile Number" [active] [ref=e149]: "9876543210"
+            - generic [ref=e150]:
+              - generic [ref=e152]: Date of Birth
+              - textbox [ref=e156]: 05 Oct 2025
+            - generic [ref=e157]:
+              - generic [ref=e159]: Subjects
+              - textbox [ref=e166]
+            - generic [ref=e169]:
+              - generic [ref=e171]: Hobbies
+              - generic [ref=e172]:
+                - generic [ref=e173]:
+                  - checkbox "Sports" [ref=e174]
+                  - generic [ref=e175]: Sports
+                - generic [ref=e176]:
+                  - checkbox "Reading" [ref=e177]
+                  - generic [ref=e178]: Reading
+                - generic [ref=e179]:
+                  - checkbox "Music" [ref=e180]
+                  - generic [ref=e181]: Music
+            - generic [ref=e182]:
+              - generic [ref=e184]: Picture
+              - generic [ref=e186]:
+                - generic [ref=e187]: Select picture
+                - button "Select picture" [ref=e188]
+            - generic [ref=e189]:
+              - generic [ref=e191]: Current Address
+              - textbox "Current Address" [ref=e193]
+            - generic [ref=e194]:
+              - generic [ref=e196]: State and City
+              - generic [ref=e199]:
+                - generic [ref=e200]:
+                  - generic [ref=e201]: Select State
+                  - textbox [ref=e204]
+                - img [ref=e208]
+              - generic [ref=e210]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: Select City
+                      - generic:
+                        - generic:
+                          - textbox [disabled]
+                    - generic:
+                      - generic:
+                        - img
+            - button "Submit" [ref=e213] [cursor=pointer]
+        - iframe [ref=e217]:
+          - generic [ref=f3e3]:
+            - button [ref=f3e4]:
+              - img [ref=f3e5]
+            - generic [ref=f3e7]:
+              - generic [ref=f3e9]:
+                - generic [ref=f3e13]:
+                  - button "Play video" [ref=f3e17] [cursor=pointer]:
+                    - img [ref=f3e18] [cursor=pointer]
+                  - button "Unmute video" [ref=f3e21] [cursor=pointer]
+                - button "Replay" [ref=f3e27]:
+                  - img [ref=f3e29] [cursor=pointer]
+                - img [ref=f3e33]
+              - button "Learn more" [ref=f3e38] [cursor=pointer]
+      - generic [ref=e222]:
+        - img "Build PlayWright tests with AI" [ref=e224] [cursor=pointer]
+        - iframe [ref=e227]:
+          
+    - contentinfo [ref=e228]:
+      - generic [ref=e229]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```

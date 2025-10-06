@@ -1,0 +1,137 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+    - iframe [ref=e9]:
+      - generic [ref=f1e2]:
+        - link "Advertisement" [ref=f1e4] [cursor=pointer]:
+          - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsvRI9FL3HripTADJFpRkfnv5Ks1ZM7wPT2HahplRnye3zixg2ExFbOXVn-3SK7-FfpkRX1doTxFeBN-LG8YMRy6cS3pgAxqIdIACDJ1c613d1LrEciojLrMjKCk3V-zr_KsV1_Pnye8b39h-TSoDyuZ8Rv59obalM_nxkyr23zVLwKQCLOEmT6r2sxroYmNJ17ixFcRDXterAzmrz8ODWdF1lzH5Yeh8oSBsb5heRLk4cpLsMQFDpZVQNNTV-uN1q1Gkfzx6XYNx74h1HHbpyh5ifKZYTurT009xoJS8Xm_Lvfgw4dz4beSiFCgqIrsGaUDlxkZLB5blQDXnlgo74HuOJyOjYnqW4_qcgfwgzh1dw7ECsn2KTjWysHX_tGiUEpRj9Nj8vVpDl3aHlsAvk5LZJOcuM6R7rdddH0qHLekFXQZOnRp3zmoclXmLJyBDxgSFxXr3Xnhq6x-bX5dAHdDpbNi0_2BKzZ1--AtAhVOpXNdhCFpWKdOHOJAxSbrJssUHJnulkYwktbb5saD2ApDnZGmPe2cq-hKsCrUPkpMTCtemDDOYtbIoSOZDtU5MW-CXa1-xs4bVucaFBz6Xy9M8Rzc36C0wKz19yQoZN-SBGdoQf7YysrH5u4CJkCCvGnkYWuoka0_eUgDM6rmyu4VtEM_OB5nZPcS1vo0UaKUOB6yaMHCDHJU_mhjQzHLo5VNJwjxtJQMTkJPQ1zH4b_9u108RQIbX3IKcMdlr0H3xw6QM442n7qjqTbeHocWN78nslqiNAfTfL0j9icHHYTLIPvzk6ko1JGzRtQtZ0k0deN7JiA_sGw50VoE553a9PGVoApMLAZ_GTtS7h3jtEIx0SHebwFBDKvnd5loQSekqKDnpItDeDEFVV5O2ixH5GUCMfXDc08w2MgR1SOlvTP6mR-wm5AwQvgtMA_sJlbnYrYHo3n6jM7HxKou-PWAGBEx2nHPSbyKcwpYu6aAmhbh4SDpLPxNE47sFgAzYV7EOOaflhlN1ix7GbM36vYI_Sb61h6YCe9orZxVH9eYkIdVd5Ea1U3EXLMXAplEpDhjSelhDk539MSwtmcJ_Eph5_hYPC6V1J4EXWelgezr19ga57bGlbHKwJ5XDgUbosk8tizt_EbPhR9m4YgnZBPKNalfm2NvC0nbIY7cY1Ej2RR7Sd0-JotZRacoKGl3ydaGWDGR_NgBW6Xp4-Y2gxe1C3gUk4J39zReqLS2Cg7KcqOogWZTpLbv8YJy-FlcDCRrEHh5cCCdBbPCQqjreDDfQuAes2nyc5HRMBNChvLMeJ4seTQIgBVDX0ZrS-gyxsBWlOqeo8SSkCtkcPE0P6RTw0oyg3885xur-BPziTsa4mGEmmQoE_WqnckSe38j0YRLtOm5tnGh6zn1dF_WG65CCQRuEV5LWxOKcmT99O2NT7yaVofDFhq2OtFF-YZOXUIbCL9yqWsu2lV_eWoiBhfkhrHJ_qB4dc0CLqfsuEEzay6Y3ruIT7VAhCz00MIVoSvcMu5WwMQCnEtiv34SDcQKPvPBhc48ctDIwHUvI3hbcP1jStAW5UCgHylGyQSTNh1CeGfUG3PBWbZBiuHmtK3Cojx2-w-gUI5ihIHYjuWEucjqGUYd_GeYCfohyq1am0ITNPSmLkxadkzrfrMk3K1AW6QODdH1E3njgf8uHxUdVjguxxEnuy9pw47OP8bVOpzSg9g0TNj56qpIquhpFowqKVU1p3wP-e6LN13Sx-RU_jEpdEtphXlhF65N7HSdnTNTYXsXg8fxP7RZWOqnUUNsvsRUcIWDvUFissJTudhjBgMiDfPeRvil0tegrGP06q0bRfS48MAmc--78jqoqWEfJShdeh9huX6ndbJcEFqOzR7QHHCmGmP7yfHixpygMmmq1QGl7LVwFVaYaN7ku9ztJ_IBCdE&sai=AMfl-YTdJ60aGSK14HOE4Npr_RivLISVGoj2jZq93icbIkJXUdRkZB_7ks5IkLL6OookabpNgJQmop1_vjNES5wDe5ie0RcqJQY90D64JSjSq7W1-veiensiv2o8zj5o2yJDbfL024yd8m6HuhHV3V9FgxAeQZFmb1ZF2b1rvrRoUX5ZoN2dmuUlt-b3CJbR6GUZM_gC4oNFFehXsR8BGxmwgcR3I-6RQSzSaGMeDV3ivmUMuFHDWaJ0SXrsZH_YBP_XRH5ghfwRZOFtAxbk6YYjZRI9kXIIxUJB_axgb9C8S5xu6WPoY9MuUO5zrwBBYA40uG688tgWiF3D5arKy7ssRwsvSjEE5AT71r9SQvZn5BcZQdHhte95G2YVDPJcT3pkDahbQ3WxLE7eSRlc2Cgk2ElwJ_SYeJ6tKeXkYO73W5IW47EzysVqn6i3Tm78i_nIjb8uElJZPTZ5laC7S0zf_MWq0SPmkt5EkYVb_WyBI7WrrC-F8evxKaEqususl1bPE22_ar39eQpRUI4JXQsyJKnEoMJ6E-Le2R4JUh-NVc3CZKS4ORG3DgAA1LujW8Z61xb-aL1WF5jS9matbLqMumZpGnAJ4ev3QBMcXtxU&sig=Cg0ArKJSzMBw0-7DliIx&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.visitdubai.com/en/dubai-ready-for-a-surprise%3Futm_source%3Dprogrammatic%26utm_medium%3Ddisplay%26utm_campaign%3Dseasonalaonapac%26utm_term%3Dind-en_indiabrandambassador%26utm_content%3Dconsideration_banner728x90_OPXInmarketAll%26dclid%3D%25edclid!%26gad_source%3D7
+          - img "Advertisement" [ref=f1e5] [cursor=pointer]
+        - generic [ref=f1e6]:
+          - generic:
+            - img [ref=f1e10] [cursor=pointer]
+            - button [ref=f1e12] [cursor=pointer]:
+              - img [ref=f1e13] [cursor=pointer]
+  - generic [ref=e10]:
+    - banner [ref=e11]:
+      - link [ref=e12] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e13] [cursor=pointer]
+    - generic [ref=e16]:
+      - generic [ref=e19]:
+        - generic [ref=e22] [cursor=pointer]:
+          - generic [ref=e23] [cursor=pointer]:
+            - img [ref=e25] [cursor=pointer]
+            - text: Elements
+          - img [ref=e30] [cursor=pointer]
+        - generic [ref=e36] [cursor=pointer]:
+          - generic [ref=e37] [cursor=pointer]:
+            - img [ref=e39] [cursor=pointer]
+            - text: Forms
+          - img [ref=e45] [cursor=pointer]
+        - generic [ref=e51] [cursor=pointer]:
+          - generic [ref=e52] [cursor=pointer]:
+            - img [ref=e54] [cursor=pointer]
+            - text: Alerts, Frame & Windows
+          - img [ref=e59] [cursor=pointer]
+        - generic [ref=e63]:
+          - generic [ref=e65] [cursor=pointer]:
+            - generic [ref=e66] [cursor=pointer]:
+              - img [ref=e68] [cursor=pointer]
+              - text: Widgets
+            - img [ref=e73] [cursor=pointer]
+          - list [ref=e78]:
+            - listitem [ref=e79] [cursor=pointer]:
+              - img [ref=e80] [cursor=pointer]
+              - generic [ref=e82] [cursor=pointer]: Accordian
+            - listitem [ref=e83] [cursor=pointer]:
+              - img [ref=e84] [cursor=pointer]
+              - generic [ref=e86] [cursor=pointer]: Auto Complete
+            - listitem [ref=e87] [cursor=pointer]:
+              - img [ref=e88] [cursor=pointer]
+              - generic [ref=e90] [cursor=pointer]: Date Picker
+            - listitem [ref=e91] [cursor=pointer]:
+              - img [ref=e92] [cursor=pointer]
+              - generic [ref=e94] [cursor=pointer]: Slider
+            - listitem [ref=e95] [cursor=pointer]:
+              - img [ref=e96] [cursor=pointer]
+              - generic [ref=e98] [cursor=pointer]: Progress Bar
+            - listitem [ref=e99] [cursor=pointer]:
+              - img [ref=e100] [cursor=pointer]
+              - generic [ref=e102] [cursor=pointer]: Tabs
+            - listitem [ref=e103] [cursor=pointer]:
+              - img [ref=e104] [cursor=pointer]
+              - generic [ref=e106] [cursor=pointer]: Tool Tips
+            - listitem [ref=e107] [cursor=pointer]:
+              - img [ref=e108] [cursor=pointer]
+              - generic [ref=e110] [cursor=pointer]: Menu
+            - listitem [ref=e111] [cursor=pointer]:
+              - img [ref=e112] [cursor=pointer]
+              - generic [ref=e114] [cursor=pointer]: Select Menu
+        - generic [ref=e117] [cursor=pointer]:
+          - generic [ref=e118] [cursor=pointer]:
+            - img [ref=e120] [cursor=pointer]
+            - text: Interactions
+          - img [ref=e125] [cursor=pointer]
+        - generic [ref=e131] [cursor=pointer]:
+          - generic [ref=e132] [cursor=pointer]:
+            - img [ref=e134] [cursor=pointer]
+            - text: Book Store Application
+          - img [ref=e139] [cursor=pointer]
+      - generic [ref=e143]:
+        - iframe [ref=e146]:
+          
+        - generic [ref=e147]:
+          - heading "Select Menu" [level=1] [ref=e148]
+          - generic [ref=e150]: Select Value
+          - generic [ref=e154]:
+            - generic [ref=e155]:
+              - generic [ref=e156]: Select Option
+              - textbox [ref=e159]
+            - img [ref=e163]
+          - generic [ref=e166]: Select One
+          - generic [ref=e170]:
+            - generic [ref=e171]:
+              - generic [ref=e172]: Select Title
+              - textbox [ref=e175]
+            - img [ref=e179]
+          - generic [ref=e182]: Old Style Select Menu
+          - combobox [ref=e186]:
+            - option "Red"
+            - option "Blue"
+            - option "Green"
+            - option "Yellow" [selected]
+            - option "Purple"
+            - option "Black"
+            - option "White"
+            - option "Voilet"
+            - option "Indigo"
+            - option "Magenta"
+            - option "Aqua"
+          - generic [ref=e188]:
+            - paragraph [ref=e189]:
+              - generic [ref=e190]: Multiselect drop down
+            - generic [ref=e192]:
+              - generic [ref=e193]:
+                - generic [ref=e194]: Select...
+                - textbox [ref=e197]
+              - img [ref=e201]
+          - generic [ref=e204]:
+            - paragraph [ref=e205]:
+              - generic [ref=e206]: Standard multi select
+            - listbox [ref=e207]:
+              - option "Volvo" [ref=e208]
+              - option "Saab" [ref=e209]
+              - option "Opel" [ref=e210]
+              - option "Audi" [ref=e211]
+        - iframe [ref=e215]:
+          
+      - generic [ref=e220]:
+        - img "Build PlayWright tests with AI" [ref=e222] [cursor=pointer]
+        - iframe [ref=e225]:
+          
+    - contentinfo [ref=e226]:
+      - generic [ref=e227]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```
